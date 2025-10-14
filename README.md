@@ -2,27 +2,27 @@
 
 This repository contains the complete solution for the **Quant Challenge 2025**. The project is divided into two distinct but related components:
 
-1. **Market Research & Prediction:** A machine learning model developed in a Jupyter Notebook (research.ipynb) to predict target variables based on anonymised time-series data.  
-2. **Live Algorithmic Trading:** An automated market-making bot (template.py) designed to trade on a real-time basketball win probability market.
+1. **Market Research & Prediction:** A machine learning model developed in a Jupyter Notebook (`research.ipynb`) to predict target variables based on anonymised time-series data.  
+2. **Live Algorithmic Trading:** An automated market-making bot (`template.py`) designed to trade on a real-time basketball win probability market.
 
 ## **Table of Contents**
 
-* [Part 1: Market Research (Machine Learning)](https://www.google.com/search?q=%23part-1-market-research-machine-learning)  
-  * [Objective](https://www.google.com/search?q=%23objective)  
-  * [Methodology](https://www.google.com/search?q=%23methodology)  
-  * [Key Findings](https://www.google.com/search?q=%23key-findings)  
-  * [Model Performance](https://www.google.com/search?q=%23model-performance)  
-* [Part 2: Algorithmic Trading](https://www.google.com/search?q=%23part-2-algorithmic-trading)  
-  * [Objective](https://www.google.com/search?q=%23objective-1)  
-  * [Strategy: The Dynamic Fair Value Quoter](https://www.google.com/search?q=%23strategy-the-dynamic-fair-value-quoter)  
-  * [Core Implementation](https://www.google.com/search?q=%23core-implementation)  
-* [Project Structure](https://www.google.com/search?q=%23project-structure)  
-* [Getting Started](https://www.google.com/search?q=%23getting-started)  
-  * [Prerequisites](https://www.google.com/search?q=%23prerequisites)  
-  * [Installation](https://www.google.com/search?q=%23installation)  
-* [Usage](https://www.google.com/search?q=%23usage)  
-  * [Running the Research Notebook](https://www.google.com/search?q=%23running-the-research-notebook)  
-  * [Running the Trading Algorithm](https://www.google.com/search?q=%23running-the-trading-algorithm)
+* [Part 1: Market Research (Machine Learning)]
+  * [Objective]
+  * [Methodology]
+  * [Key Findings]
+  * [Model Performance]
+* [Part 2: Algorithmic Trading]
+  * [Objective]
+  * [Strategy: The Dynamic Fair Value Quoter]
+  * [Core Implementation]
+* [Project Structure]
+* [Getting Started]
+  * [Prerequisites]
+  * [Installation]
+* [Usage]
+  * [Running the Research Notebook]
+  * [Running the Trading Algorithm]
 
 ## **Part 1: Market Research (Machine Learning)**
 
@@ -38,7 +38,7 @@ The approach, detailed in research.ipynb, follows a structured machine learning 
 
 1. **Exploratory Data Analysis (EDA):** Initial analysis began with calculating the correlation matrix between all features and the two target variables. This revealed that Y1 and Y2 have distinct and largely separate feature dependencies.  
 2. **Feature Selection:** Based on the correlation analysis, two separate feature sets were created: one optimised for predicting Y1 and another for Y2. This decision is crucial as it allows each model to focus only on the most relevant signals.  
-3. **Model Selection:** We evaluated two powerful tree-based models: **Random Forest Regressor** and **XGBoost Regressor**. XGBoost was ultimately chosen as the primary model due to its typically higher performance ceiling in regression tasks.  
+3. **Model Selection:** Two powerful tree-based models were evaluated: **Random Forest Regressor** and **XGBoost Regressor**. XGBoost was ultimately chosen as the primary model due to its typically higher performance ceiling in regression tasks.  
 4. **Hyperparameter Tuning:** A rigorous tuning process was conducted using GridSearchCV with 3-fold cross-validation. The search focused on optimising key parameters such as n\_estimators, max\_depth, and learning\_rate to maximise the neg\_mean\_squared\_error metric.  
 5. **Final Model Training:** After identifying the optimal hyperparameters, final models for Y1 and Y2 were trained on 100% of the preprocessed training data.
 
@@ -92,7 +92,7 @@ The strategy is implemented within the Strategy class in template.py and is enti
 ### **Installation**
 
 1. **Clone the repository:**  
-   git clone \[https://github.com/your-username/QuantChallenge2025.git\](https://github.com/your-username/QuantChallenge2025.git)  
+   git clone \[https://github.com/georgge-jy/QuantChallenge25.git\](https://github.com/georgge-jy/QuantChallenge25.git)  
    cd QuantChallenge2025
 
 2. **Create and activate a virtual environment:**  
